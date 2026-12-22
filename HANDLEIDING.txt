@@ -1,0 +1,14 @@
+BEET! versie 8 - installatie en gegevensbehoud
+
+1. Upload de volledige inhoud van deze map (index.html, manifest.webmanifest, sw.js en icons/) naar één HTTPS-website, bijvoorbeeld GitHub Pages. Publiceer nooit back-ups of geëxporteerde visdagen.
+2. iPhone: open de HTTPS-link in Safari > Deel > Zet op beginscherm > Voeg toe.
+3. Android: open de HTTPS-link in Chrome > menu > App installeren of Toevoegen aan startscherm.
+4. Delen: open overzicht Visdagen > Delen > kies of GPS mee mag > kies WhatsApp. Indien niet ondersteund wordt een JSON-document gedownload. Verstuur dat document via WhatsApp.
+5. Ontvangen: sla het .json-document uit WhatsApp op in Bestanden/Downloads > Beet! > Visdag importeren > kies het bestand. Bij een dubbele visdag kun je overslaan of als kopie toevoegen.
+6. Back-up: kies Back-up en bewaar het JSON-bestand veilig. Back-up terugzetten importeert gegevens zonder bestaande visdagen te overschrijven.
+7. Updates: gebruik exact dezelfde HTTPS-URL en hetzelfde browserprofiel. Vervang alleen de publieke appbestanden, niet de URL. Maak vooraf altijd een back-up. De lokale opslag van een eerder rechtstreeks geopend HTML-bestand is NIET automatisch toegankelijk voor de PWA: exporteer daar eerst een back-up en importeer die in de PWA.
+8. Privé: alleen appbestanden staan publiek online. Visdagen en foto's blijven in lokale browseropslag, tenzij je ze zelf exporteert. Open-Meteo en OpenStreetMap krijgen wel locatievragen bij weer/kaartgebruik.
+9. Offline: de appinterface werkt na de eerste succesvolle HTTPS-lading offline. Kaarttegels, automatisch weer en online delen vereisen verbinding.
+10. Test op een echte iPhone en Android voor dagelijks gebruik. Vooral Safari-bestandsdelen, fotoformaten en opslaglimieten kunnen per toestel verschillen.
+
+Visual in this file was generated with Microsoft Copilot.
