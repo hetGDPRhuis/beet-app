@@ -1,5 +1,1 @@
-Beet! v12 - UI-update
-Upload index.html en sw.js naar de hoofdmap van je bestaande GitHub Pages repository.
-Behoud manifest.webmanifest, icons/ en fish/ zoals ze nu op GitHub staan.
-Maak eerst een back-up in Beet!. Verwijder de bestaande installatie niet.
-Deze update wijzigt de IndexedDB-structuur niet.
+Beet! v13: vervang alleen index.html in je bestaande GitHub-repository. Laat sw.js, manifest.webmanifest, fish/ en icons/ staan. Maak vooraf een back-up. De opslagstructuur is niet gewijzigd. Fotovergroting werkt via het bestaande fotovenster.
