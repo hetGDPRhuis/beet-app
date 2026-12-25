@@ -1,1 +1,1 @@
-Beet! update: upload index.html en fish/grondel.png naar je bestaande GitHub Pages repository. Laat andere bestanden ongemoeid. Maak eerst een back-up. Kaarttegels vereisen internet. De pin wordt door tikken verplaatst; bewaar daarna de visdag.
+Beet! v15: vervang index.html en behoud fish/grondel.png. Kaart met Leaflet: schuiven, knijpen om te zoomen, tikken of pin verslepen. Maak eerst een back-up. Wis geen Safari-data of app. Opslagcontroleknop toegevoegd. Leaflet-kaart vereist internet bij eerste laden.
