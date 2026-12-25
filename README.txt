@@ -1,1 +1,1 @@
-Beet! v13: vervang alleen index.html in je bestaande GitHub-repository. Laat sw.js, manifest.webmanifest, fish/ en icons/ staan. Maak vooraf een back-up. De opslagstructuur is niet gewijzigd. Fotovergroting werkt via het bestaande fotovenster.
+Beet! update: upload index.html en fish/grondel.png naar je bestaande GitHub Pages repository. Laat andere bestanden ongemoeid. Maak eerst een back-up. Kaarttegels vereisen internet. De pin wordt door tikken verplaatst; bewaar daarna de visdag.
